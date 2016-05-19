@@ -1,1 +1,4 @@
 http://www.confluent.io/blog/how-to-choose-the-number-of-topicspartitions-in-a-kafka-cluster/
+
+
+http://www.codeproject.com/Articles/1068998/Running-Apache-Kafka-on-Windows-without-Cygwin
